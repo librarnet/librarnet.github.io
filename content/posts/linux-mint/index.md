@@ -1,6 +1,6 @@
 ---
 title: "عن Linux Mint: بين إرث أوبونتو واستقلالية الهوية"
-date: 2026-12-02
+date: 2026-12-05
 tags: ["توزيعات", "مقالات تقنية"]
 image : "thumbnail.webp"
 url: /linux-mint
