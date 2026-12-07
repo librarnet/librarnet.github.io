@@ -1,6 +1,6 @@
 ---
 title: "عن Chromium من بداياته مع WebKit إلى هيمنته على الويب"
-date: 2026-12-05
+date: 2026-12-07
 tags: ["متصفحات", "مقالات تقنية"]
 image : "thumbnail.webp"
 url: /chromium
