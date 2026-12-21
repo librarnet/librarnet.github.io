@@ -1,6 +1,6 @@
 ---
 title: "عن Bash: من صدفة يونكس إلى سطر أوامر لينكس"
-date: 2026-12-14
+date: 2026-12-21
 tags: ["مقالات تقنية", "برمجيات"]
 image : "thumbnail.webp"
 url: /bash
