@@ -16,5 +16,5 @@ description = "مقالات عن التقنيات الحرة والمفتوحة 
 name = "عالم البرمجيات الحرة"
 image = "librar-logo-ico.webp"
 headline = "ننشر عن التقنيات الحرة والمفتوحة المصدر من برمجيات وتطبيقات"
-links = [ { facebook = "https://www.facebook.com/librarnet" }, { telegram = "https://t.me/librarnet" }, { github = "https://github.com/librarnet" }, { email = "mailto:librarnet@proton.me" }, { rss = "https://librar.net/index.xml" } ]
+links = [ { facebook = "https://www.facebook.com/librarnet" }, { substack = "https://substack.com/@librar" }, { telegram = "https://t.me/librarnet" }, { github = "https://github.com/librarnet" }, { email = "mailto:librarnet@proton.me" }, { rss = "https://librar.net/index.xml" } ]
 bio = ""
