@@ -1,6 +1,8 @@
 ---
 title: "عن GNU: من قصة طابعة إلى ثورة البرمجيات الحرة"
 date: 2026-12-29
+featured: false
+featuredWeight: 1
 tags: ["مقالات تقنية", "برمجيات"]
 image : "thumbnail.webp"
 url: /gnu

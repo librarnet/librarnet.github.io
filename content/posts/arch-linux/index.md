@@ -1,6 +1,8 @@
 ---
 title: "أنا أستخدم آرتش بالمناسبة: فلسفة Arch Linux وتجربة استخدامها"
 date: 2026-11-13
+featured: true
+featuredWeight: 1
 tags: ["توزيعات", "مقالات تقنية"]
 image : "thumbnail.webp"
 url: /arch-linux

@@ -1,6 +1,8 @@
 ---
 title: "نظرة على Wayland و Xorg: ما الفرق بينهما وكيف يعملان؟"
 date: 2026-11-04
+featured: true
+featuredWeight: 3
 tags: ["مقالات تقنية", "برمجيات"]
 image : "thumbnail.webp"
 url: /wayland-vs-xorg

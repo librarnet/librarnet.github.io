@@ -1,4 +1,6 @@
 # Site-specific wording; all other translations come from Blowfish.
+highlights: "مقالات مقترحة"
+
 article:
   date_updated: "آخر تحديث: {{ .Date }}"
   views:

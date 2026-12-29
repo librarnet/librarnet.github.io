@@ -1,6 +1,8 @@
 ---
 title: "عن LibreOffice: من بدايات StarOffice إلى صراع الاستقلالية في عالم البرمجيات الحرة"
 date: 2026-12-28
+featured: false
+featuredWeight: 2
 tags: ["مقالات تقنية", "برمجيات"]
 image : "thumbnail.webp"
 url: /libreoffice

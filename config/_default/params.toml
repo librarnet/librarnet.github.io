@@ -5,8 +5,8 @@ enableSearch = true
 enableCodeCopy = true
 enableStyledScrollbar = true
 disableImageOptimization = false
-thumbnailAspectRatio = "1.7778"
-imageFitFeature = "contain"
+#thumbnailAspectRatio = "1.7778"
+#imageFitFeature = "contain"
 disableTextInHeader = true
 highlightCurrentMenuArea = true
 smartTOC = true
@@ -24,6 +24,8 @@ showScrollToTop = true
 
 [homepage]
 layout = "profile"
+showHighlights = true
+highlightsCount = 4
 showRecent = true
 showRecentItems = 9
 showMoreLink = true

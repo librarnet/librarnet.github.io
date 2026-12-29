@@ -1,6 +1,8 @@
 ---
 title: "كيف تخرج من Vim: من محررات يونكس الأولى إلى فلسفة التحرير بلوحة المفاتيح"
 date: 2026-12-27
+featured: false
+featuredWeight: 3
 tags: ["مقالات تقنية", "برمجيات"]
 image : "thumbnail.webp"
 url: /vim

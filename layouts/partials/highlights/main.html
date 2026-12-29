@@ -1,0 +1,32 @@
+{{ if site.Params.homepage.showHighlights }}
+  {{ $posts := where site.RegularPages "Section" "posts" }}
+  {{ $published := where $posts "Draft" false }}
+  {{ $featured := where $published "Params.featured" true }}
+  {{ $limit := site.Params.homepage.highlightsCount | default 4 }}
+  {{ with first $limit (sort $featured "Params.featuredweight" "asc") }}
+    <section class="highlights" aria-labelledby="highlights-title">
+      <h2 id="highlights-title" class="mt-12 text-2xl font-extrabold mb-6">{{ i18n "highlights" }}</h2>
+      <div class="highlights-grid">
+        {{ range . }}
+          <article class="highlights-card">
+            <a href="{{ .RelPermalink }}">
+              {{ $feature := partial "functions/feature-resource.html" . }}
+              {{ with $feature.resource }}
+                {{ $image := partial "functions/responsive-image.html" (dict "resource" . "widths" (slice 400 600 900 1200) "src" 600) }}
+                <img
+                  class="nozoom"
+                  src="{{ $image.src }}"
+                  {{ with $image.srcset }}srcset="{{ . }}" sizes="(min-width: 1280px) 504px, (min-width: 640px) 45vw, 90vw"{{ end }}
+                  alt=""
+                  decoding="async">
+              {{ else }}
+                {{ with $feature.url }}<img class="nozoom" src="{{ . }}" alt="" decoding="async">{{ end }}
+              {{ end }}
+              <h3>{{ .Title | emojify }}</h3>
+            </a>
+          </article>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+{{ end }}

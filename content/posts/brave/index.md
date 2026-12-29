@@ -1,6 +1,8 @@
 ---
 title: "متصفح Brave: بداياته وميزات الخصوصية والمحطات الجدلية"
 date: 2026-11-30
+featured: true
+featuredWeight: 2
 tags: ["متصفحات", "مقالات تقنية"]
 image : "thumbnail.webp"
 url: /brave

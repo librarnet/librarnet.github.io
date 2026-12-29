@@ -1,6 +1,8 @@
 ---
 title: "عن Fedora: تاريخها وأدواتها وعلاقتها بـ RedHat!"
 date: 2026-11-17
+featured: true
+featuredWeight: 4
 tags: ["توزيعات", "مقالات تقنية"]
 image : "thumbnail.webp"
 url: /fedora
