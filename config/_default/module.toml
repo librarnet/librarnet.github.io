@@ -1,4 +1,2 @@
 [hugoVersion]
-  extended = true
-  min = "0.170.0"
-  max = "0.173.0"
+  min = "0.169.0"
