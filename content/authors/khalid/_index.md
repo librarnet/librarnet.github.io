@@ -13,9 +13,6 @@ title: "خالد"
           aria-label="{{ $name | title }}" rel="me noopener noreferrer">{{< icon "github" >}}</a>
         <a class="px-1 hover:text-primary-700 dark:hover:text-primary-400" href="mailto:kaleed@tutanota.com" target="_blank"
           aria-label="{{ $name | title }}" rel="me noopener noreferrer">{{< icon "email" >}}</a>
-        <a class="px-1 hover:text-primary-700 dark:hover:text-primary-400" href="https://kaleedtc.github.io" target="_blank"
-          aria-label="{{ $name | title }}" rel="me noopener noreferrer">{{< icon "link" >}}</a>
-      </div>
-    </div>
+        
   </div>
 </div>
